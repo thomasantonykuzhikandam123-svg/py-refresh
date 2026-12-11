@@ -1,0 +1,7 @@
+time,x,y,battery,event
+09:00,0.0,0.0,100,start
+09:05,2.5,0.0,92,clean
+09:12,4.0,1.5,81,obstacle
+09:20,6.0,3.0,64,clean
+09:31,7.5,4.0,9,battery_low
+09:32,0.0,0.0,8,dock

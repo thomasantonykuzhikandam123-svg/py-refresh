@@ -1,0 +1,6 @@
+09:00 start
+09:05 clean aisle_1
+09:12 obstacle person
+09:20 clean aisle_2
+09:31 battery low
+09:32 dock
