@@ -1,0 +1,5 @@
+08:00 start
+08:10 obstacle person
+08:11 resume
+08:30 obstacle forklift
+08:45 dock

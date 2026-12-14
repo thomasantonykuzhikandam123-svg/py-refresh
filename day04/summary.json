@@ -1,0 +1,12 @@
+{
+  "rows": 6,
+  "skipped": [],
+  "lowest_battery": 8,
+  "events": {
+    "start": 1,
+    "clean": 2,
+    "obstacle": 1,
+    "battery_low": 1,
+    "dock": 1
+  }
+}
